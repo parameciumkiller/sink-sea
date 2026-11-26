@@ -1,0 +1,108 @@
+plugins {
+    id 'java'
+    id 'idea'
+    id 'net.neoforged.moddev' version '2.0.141'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = project.neo_version
+
+    runs {
+        client {
+            client()
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            // 开发期自检/自动驾驶（只在 dev 运行时注入，正式 jar 不受影响）
+        }
+        server {
+            server()
+            programArgument '--nogui'
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            systemProperty 'sinksea.selftest', System.getProperty('sinksea.selftest', 'true')
+        }
+        gameTestServer {
+            type = "gameTestServer"
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+        data {
+            data()
+            programArguments.addAll '--mod', project.mod_id, '--all',
+                    '--output', file('src/generated/resources/').getAbsolutePath(),
+                    '--existing', file('src/main/resources/').getAbsolutePath()
+        }
+        configureEach {
+            logLevel = org.slf4j.event.Level.INFO
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+repositories.clear()
+repositories {
+    // 本工程内置的本地镜像：补齐 maven.neoforged.net 上当前不可达的
+    // net.neoforged:minecraft-dependencies:1.21.1（清单按上一次成功解析的 dev 运行时反推）
+    maven { url = uri("${projectDir}/gradle-repo") }
+    // 注意：maven.neoforged.net 在本机不可达，放进去会让每个依赖都卡一次连接超时，
+    // 这里统一走它的 CDN 镜像 neoforged.forgecdn.net。
+    maven { url = 'https://maven.aliyun.com/repository/public/' }
+    maven { url = 'https://neoforged.forgecdn.net/releases' }
+    maven { url = 'https://libraries.minecraft.net/' }
+    mavenCentral()
+}
+
+sourceSets.main.resources { srcDir 'src/generated/resources' }
+
+tasks.named('processResources', ProcessResources).configure {
+    var replaceProperties = [
+            minecraft_version: minecraft_version, minecraft_version_range: '[1.21.1,1.21.2)',
+            neo_version: neo_version, neo_version_range: '[21.1,)',
+            loader_version_range: '[4,)',
+            mod_id: mod_id, mod_name: mod_name, mod_license: mod_license,
+            mod_version: mod_version, mod_authors: mod_authors, mod_description: mod_description,
+    ]
+    inputs.properties replaceProperties
+    filesMatching(['META-INF/neoforge.mods.toml', 'META-INF/mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties + [project: project]
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+repositories {
+    maven {
+        name = 'MinecraftForge'
+        url = 'https://maven.minecraftforge.net/'
+    }
+}
+
+dependencies {
+    // TerraBlender：向主世界注入自定义群系的标准做法（可选依赖，运行时缺失会自动降级）
+    compileOnly 'com.github.glitchfiend:TerraBlender-neoforge:1.21.1-4.1.0.8'
+    runtimeOnly 'com.github.glitchfiend:TerraBlender-neoforge:1.21.1-4.1.0.8'
+}
+
+// 正式 jar 不含开发自检（仍在 build/classes 里，dev 运行照常可用）
+jar {
+    exclude 'com/sinksea/SinkSeaDevHarness*.class'
+    exclude 'com/sinksea/client/SinkSeaClientDebug*.class'
+    // MIT 许可要求：分发副本中包含许可声明
+    from('LICENSE') {
+        into 'META-INF'
+        rename { 'LICENSE' }
+    }
+}

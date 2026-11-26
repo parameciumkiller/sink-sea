@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#C#",
+    "#S#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "sink_sea:sink_pearl"
+    },
+    "C": {
+      "item": "sink_sea:shark_tooth"
+    },
+    "S": {
+      "item": "sink_sea:shark_bite_template"
+    }
+  },
+  "result": {
+    "id": "sink_sea:shark_bite_template",
+    "count": 2
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.sinksea.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "sink_sea.refmap.json",
+  "mixins": [
+    "FishingHookMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

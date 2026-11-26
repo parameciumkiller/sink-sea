@@ -1,0 +1,48 @@
+{
+  "parent": "sink_sea:desert",
+  "display": {
+    "icon": {
+      "id": "minecraft:water_bucket"
+    },
+    "title": {
+      "translate": "advancements.sink_sea.undersea.title"
+    },
+    "description": {
+      "translate": "advancements.sink_sea.undersea.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "in_biome": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "sink_sea:sink_sea",
+                "fluid": {
+                  "fluids": "minecraft:water"
+                },
+                "position": {
+                  "y": {
+                    "max": 34
+                  }
+                },
+                "can_see_sky": false
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

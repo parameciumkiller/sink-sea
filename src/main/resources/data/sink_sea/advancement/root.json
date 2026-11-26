@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "sink_sea:sinkstone"
+    },
+    "title": {
+      "translate": "advancements.sink_sea.root.title"
+    },
+    "description": {
+      "translate": "advancements.sink_sea.root.description"
+    },
+    "background": "sink_sea:textures/gui/advancements/backgrounds/lost_sea.png",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "joined": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

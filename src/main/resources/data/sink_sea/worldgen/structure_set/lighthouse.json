@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "sink_sea:lighthouse",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 55123,
+    "spacing": 1,
+    "separation": 0,
+    "spread_type": "linear"
+  }
+}

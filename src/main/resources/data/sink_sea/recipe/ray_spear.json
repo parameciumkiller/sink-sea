@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  B",
+    " S ",
+    "S  "
+  ],
+  "key": {
+    "B": {
+      "item": "sink_sea:ray_barb"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "id": "sink_sea:ray_spear",
+    "count": 1,
+    "components": {
+      "minecraft:enchantments": {
+        "levels": {
+          "minecraft:loyalty": 3
+        },
+        "show_in_tooltip": false
+      },
+      "minecraft:enchantment_glint_override": false
+    }
+  }
+}

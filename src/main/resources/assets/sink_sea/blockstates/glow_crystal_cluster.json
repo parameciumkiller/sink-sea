@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "waterlogged=false": {
+      "model": "sink_sea:block/glow_crystal_cluster"
+    },
+    "waterlogged=true": {
+      "model": "sink_sea:block/glow_crystal_cluster"
+    }
+  }
+}

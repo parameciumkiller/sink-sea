@@ -1,0 +1,76 @@
+name: Bug report
+description: 报告一个 bug / Report a bug
+labels: [ bug ]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请尽量填完整，尤其是日志与复现步骤 —— 世界生成类问题往往只有日志能看出原因。
+        Please fill in as much as you can; logs matter a lot for worldgen issues.
+
+  - type: input
+    id: mod-version
+    attributes:
+      label: 模组版本 / Mod version
+      placeholder: 例如 1.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: neoforge
+    attributes:
+      label: NeoForge 版本 / NeoForge version
+      placeholder: 例如 21.1.235
+    validations:
+      required: true
+
+  - type: input
+    id: terrablender
+    attributes:
+      label: 是否安装 TerraBlender / TerraBlender installed?
+      placeholder: 是（版本 x.y.z）或 否
+    validations:
+      required: true
+
+  - type: input
+    id: modpack
+    attributes:
+      label: 整合包（如果有）/ Modpack (if any)
+      placeholder: 例如 ATM10 2.x；原版环境写 "vanilla"
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 发生了什么 / What happened
+      description: 期望结果 vs 实际结果
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      placeholder: |
+        1. 新建世界
+        2. 执行 /locate biome sink_sea:sink_sea
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志 / Logs
+      description: 请附 latest.log 或崩溃报告（可粘贴链接）
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: config
+    attributes:
+      label: 相关配置 / Relevant config
+      description: 如果你改过 `config/sink_sea-common.toml`，请贴出改动项
+      render: toml
+    validations:
+      required: false

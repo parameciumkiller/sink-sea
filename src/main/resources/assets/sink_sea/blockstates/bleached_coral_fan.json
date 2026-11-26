@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "waterlogged=false": {
+      "model": "sink_sea:block/bleached_coral_fan"
+    },
+    "waterlogged=true": {
+      "model": "sink_sea:block/bleached_coral_fan"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " F",
+    "F "
+  ],
+  "key": {
+    "F": {
+      "item": "sink_sea:sink_fish_fin"
+    }
+  },
+  "result": {
+    "id": "sink_sea:fin_blade",
+    "count": 1
+  }
+}

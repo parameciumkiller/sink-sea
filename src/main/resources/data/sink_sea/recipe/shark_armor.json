@@ -1,0 +1,12 @@
+{
+  "type": "sink_sea:shark_armor",
+  "template": {
+    "item": "sink_sea:shark_scale_template"
+  },
+  "base": {
+    "tag": "minecraft:trimmable_armor"
+  },
+  "addition": {
+    "item": "sink_sea:shark_scale"
+  }
+}

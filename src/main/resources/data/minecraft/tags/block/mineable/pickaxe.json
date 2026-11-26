@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "sink_sea:sinkstone",
+    "sink_sea:glow_crystal_block",
+    "sink_sea:sunken_bricks",
+    "sink_sea:sunken_brick_stairs",
+    "sink_sea:broken_pillar",
+    "sink_sea:rusted_lamp",
+    "sink_sea:sea_prism",
+    "sink_sea:abyss_stone",
+    "sink_sea:prism_bed",
+    "sink_sea:salt_block"
+  ]
+}

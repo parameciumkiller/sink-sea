@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "waterlogged=false": {
+      "model": "sink_sea:block/angler_lantern"
+    },
+    "waterlogged=true": {
+      "model": "sink_sea:block/angler_lantern"
+    }
+  }
+}

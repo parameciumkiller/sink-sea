@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "key": {
+    "S": { "item": "sink_sea:salt_crust" }
+  },
+  "result": { "id": "sink_sea:salt_block", "count": 1 }
+}

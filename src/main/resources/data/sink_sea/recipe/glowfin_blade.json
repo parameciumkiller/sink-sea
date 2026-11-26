@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "sink_sea:glowfin_scale"
+    },
+    {
+      "item": "sink_sea:glowfin_scale"
+    },
+    {
+      "item": "sink_sea:glowfin_scale"
+    },
+    {
+      "item": "minecraft:gold_ingot"
+    },
+    {
+      "item": "minecraft:stick"
+    }
+  ],
+  "result": {
+    "id": "sink_sea:glowfin_blade",
+    "count": 1
+  }
+}

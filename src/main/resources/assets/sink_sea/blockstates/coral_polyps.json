@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "open=false,waterlogged=false": {
+      "model": "sink_sea:block/coral_polyps_closed"
+    },
+    "open=false,waterlogged=true": {
+      "model": "sink_sea:block/coral_polyps_closed"
+    },
+    "open=true,waterlogged=false": {
+      "model": "sink_sea:block/coral_polyps_open"
+    },
+    "open=true,waterlogged=true": {
+      "model": "sink_sea:block/coral_polyps_open"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "sink_sea:glow_crystal_block"
+    }
+  ],
+  "result": {
+    "id": "sink_sea:glow_shard",
+    "count": 4
+  }
+}

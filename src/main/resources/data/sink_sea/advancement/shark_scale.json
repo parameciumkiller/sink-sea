@@ -1,0 +1,36 @@
+{
+  "parent": "sink_sea:undersea",
+  "display": {
+    "icon": {
+      "id": "sink_sea:shark_scale_template"
+    },
+    "title": {
+      "translate": "advancements.sink_sea.shark_scale.title"
+    },
+    "description": {
+      "translate": "advancements.sink_sea.shark_scale.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "sink_sea:shark_scale_template",
+            "count": {
+              "min": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 30
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "sink_sea:angler_lure"
+    },
+    {
+      "item": "minecraft:lantern"
+    },
+    {
+      "item": "sink_sea:glow_shard"
+    }
+  ],
+  "result": {
+    "id": "sink_sea:angler_lantern",
+    "count": 1
+  }
+}

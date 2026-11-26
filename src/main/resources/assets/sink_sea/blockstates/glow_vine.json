@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "waterlogged=false": {
+      "model": "sink_sea:block/glow_vine"
+    },
+    "waterlogged=true": {
+      "model": "sink_sea:block/glow_vine"
+    }
+  }
+}

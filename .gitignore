@@ -1,0 +1,29 @@
+# Gradle / 构建产物
+build/
+.gradle/
+out/
+!gradle/wrapper/gradle-wrapper.jar
+
+# 运行目录（存档、日志、截图都很大）
+run/
+
+# 开发脚本与临时备份
+.dev/*.bak-*
+.dev/recover/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# 系统
+Thumbs.db
+desktop.ini
+
+# 开发辅助脚本与临时文件（不入库）
+.dev/
+__pycache__/
+*.pyc
+.acl-recovery/
+IDEA.md

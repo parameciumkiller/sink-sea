@@ -1,0 +1,56 @@
+{
+  "temperature": 0.5,
+  "downfall": 0.9,
+  "has_precipitation": true,
+  "effects": {
+    "fog_color": 534064,
+    "water_color": 1204330,
+    "water_fog_color": 533548,
+    "sky_color": 662050,
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    }
+  },
+  "spawners": {
+    "water_creature": [
+      {
+        "type": "sink_sea:sink_fish",
+        "weight": 12,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "sink_sea:glow_jelly",
+        "weight": 8,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "sink_sea:abyss_lurker",
+        "weight": 4,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ]
+  },
+  "spawn_costs": {},
+  "carvers": {
+    "air": []
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ]
+}

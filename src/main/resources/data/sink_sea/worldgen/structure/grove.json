@@ -1,0 +1,8 @@
+{
+  "type": "sink_sea:sink_sea_site",
+  "kind": "grove",
+  "biomes": "#minecraft:is_overworld",
+  "spawn_overrides": {},
+  "step": "underground_decoration",
+  "terrain_adaptation": "none"
+}

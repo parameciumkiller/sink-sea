@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "sink_sea:sink_pearl" },
+    { "item": "sink_sea:sink_pearl" },
+    { "item": "sink_sea:sink_pearl" },
+    { "item": "sink_sea:sea_prism" },
+    { "item": "minecraft:gold_ingot" }
+  ],
+  "result": { "id": "sink_sea:tidal_charm", "count": 1 }
+}

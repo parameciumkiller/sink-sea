@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "sink_sea:bones",
+      "weight": 3
+    },
+    {
+      "structure": "sink_sea:ruins",
+      "weight": 2
+    },
+    {
+      "structure": "sink_sea:mound",
+      "weight": 2
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 913725,
+    "spacing": 8,
+    "separation": 5
+  }
+}

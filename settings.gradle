@@ -1,0 +1,19 @@
+pluginManagement {
+    repositories {
+        // 本地离线仓库（可选）：用环境变量 SINKSEA_LOCAL_MAVEN 指定，
+        // 默认取 用户目录/mcstudio/.maven-local；不存在就跳过，保证别人 clone 后也能构建。
+        def localRepo = System.getenv('SINKSEA_LOCAL_MAVEN') ?:
+                "${System.getProperty('user.home')}/mcstudio/.maven-local"
+        if (file(localRepo).exists()) {
+            maven { url = uri(localRepo) }
+        }
+        maven { url = 'https://maven.aliyun.com/repository/public/' }
+        maven { url = 'https://neoforged.forgecdn.net/releases' }
+        gradlePluginPortal()
+        mavenCentral()
+    }
+}
+
+gradle.startParameter.configureOnDemand = false
+
+rootProject.name = 'sink_sea'

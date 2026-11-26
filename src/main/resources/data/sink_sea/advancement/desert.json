@@ -1,0 +1,39 @@
+{
+  "parent": "sink_sea:root",
+  "display": {
+    "icon": {
+      "id": "sink_sea:sink_sand"
+    },
+    "title": {
+      "translate": "advancements.sink_sea.desert.title"
+    },
+    "description": {
+      "translate": "advancements.sink_sea.desert.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "in_biome": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "sink_sea:scorched_flats"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 20
+  }
+}

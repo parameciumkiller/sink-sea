@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "waterlogged=false": {
+      "model": "sink_sea:block/sink_sea_kelp"
+    },
+    "waterlogged=true": {
+      "model": "sink_sea:block/sink_sea_kelp"
+    }
+  }
+}

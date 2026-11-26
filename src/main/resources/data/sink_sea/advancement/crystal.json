@@ -1,0 +1,36 @@
+{
+  "parent": "sink_sea:undersea",
+  "display": {
+    "icon": {
+      "id": "sink_sea:glow_crystal_block"
+    },
+    "title": {
+      "translate": "advancements.sink_sea.crystal.title"
+    },
+    "description": {
+      "translate": "advancements.sink_sea.crystal.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "sink_sea:glow_crystal_block",
+            "count": {
+              "min": 1
+            }
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#C#",
+    "#S#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "sink_sea:sea_prism"
+    },
+    "C": {
+      "item": "sink_sea:shark_scale"
+    },
+    "S": {
+      "item": "sink_sea:shark_scale_template"
+    }
+  },
+  "result": {
+    "id": "sink_sea:shark_scale_template",
+    "count": 2
+  }
+}

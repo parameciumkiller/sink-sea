@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "sink_sea:sink_fish_fin"
+    },
+    {
+      "item": "sink_sea:sink_fish_fin"
+    },
+    {
+      "item": "sink_sea:purple_amber"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    }
+  ],
+  "result": {
+    "id": "sink_sea:fin_booster",
+    "count": 1
+  }
+}

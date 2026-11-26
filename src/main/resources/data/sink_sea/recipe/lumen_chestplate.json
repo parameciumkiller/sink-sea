@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "M M",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "sink_sea:lumen_membrane"
+    }
+  },
+  "result": {
+    "id": "sink_sea:lumen_chestplate",
+    "count": 1
+  }
+}

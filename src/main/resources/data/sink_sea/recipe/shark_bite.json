@@ -1,0 +1,12 @@
+{
+  "type": "sink_sea:shark_bite",
+  "template": {
+    "item": "sink_sea:shark_bite_template"
+  },
+  "base": {
+    "tag": "sink_sea:shark_bite_eligible"
+  },
+  "addition": {
+    "item": "sink_sea:shark_tooth"
+  }
+}

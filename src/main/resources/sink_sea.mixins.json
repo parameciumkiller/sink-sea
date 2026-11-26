@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.sinksea.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "refmap": "sink_sea.refmap.json",
+  "client": [
+    "LevelRendererMixin",
+    "EntityRenderDispatcherMixin",
+    "ItemRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

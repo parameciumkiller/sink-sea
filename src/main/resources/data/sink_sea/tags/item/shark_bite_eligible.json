@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:swords",
+    "sink_sea:fin_blade",
+    "sink_sea:glowfin_blade",
+    "sink_sea:ray_spear"
+  ]
+}
